@@ -6,7 +6,7 @@ If you want to just install the latest binary version of the plugin, it is here:
 
 [Binary DeltaTimeFilter plugin dll](https://liveaction.box.com/s/txsbln487o2z8vpjhw7qyru0jt9orahz)
 
-To use the DeltaTimeFilter first build it, and copy the DeltaTimeFilter.dll into your Omnipeek folder.
+To use the DeltaTimeFilter first download or build it, and copy the DeltaTimeFilter.dll into your Omnipeek folder.
 
 This folder is here by default: "c:\program files\liveaction\omnipeek\plugins" 
 
