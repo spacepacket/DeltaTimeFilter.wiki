@@ -4,7 +4,7 @@ The DeltaTimeFilter is a plugin for Omnipeek that is written in C++ and built wi
 
 If you want to just install the latest binary version of the plugin, it is here:
 
-[Binary DeltaTimeFilter plugin dll](https://liveaction.box.com/s/txsbln487o2z8vpjhw7qyru0jt9orahz)t9orahz
+[Binary DeltaTimeFilter plugin dll](https://liveaction.box.com/s/txsbln487o2z8vpjhw7qyru0jt9orahz)
 
 To use the DeltaTimeFilter first build it, and copy the DeltaTimeFilter.dll into your Omnipeek folder.
 
