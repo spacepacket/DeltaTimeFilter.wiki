@@ -22,6 +22,6 @@ When the filter is applied (hit Return) a dialog will appear showing the number 
 
 By adding the Delta Time column the delta time from the previous packet will be obvious.
 
-![](https://github.com/spacepacket/DeltaTimeFilter/blob/main/doc/DeltaTimeFilter43.png)
+![](https://github.com/spacepacket/DeltaTimeFilter/blob/main/doc/DeltaTimeFilter4.png)
 
 
